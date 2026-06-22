@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 
-BASE_PATH = Path.cwd() / "data"
+BASE_PATH = Path(__file__).resolve().parent.parent / "tests" / "data"
 
 
 def read_file(file_name: str) -> dict:

@@ -29,3 +29,6 @@ class RestfulBookerClient(BaseClient):
     def delete_booking(self, booking_id):
         url = f"{BASE_URI}/{booking_id}"
         return self.request.delete_request(url, self.headers_with_basic_auth)
+
+# This layer contains all business operations related to the Restful Booker API."
+# Each method internally calls the Request Layer.

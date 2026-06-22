@@ -1,5 +1,6 @@
 import pytest
 
+from tests.test_restful_booker_crud_operation import client
 from utils.file_reader import read_file
 
 
@@ -16,3 +17,5 @@ def create_data():
 @pytest.fixture(scope="session")
 def update_data():
     yield read_file("update_booking.json")
+
+
